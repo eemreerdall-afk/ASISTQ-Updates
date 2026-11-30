@@ -10,20 +10,20 @@
     ]
   },
   "published": {
-    "notes": "9 ve 10. sınıflar için rozet sıralaması, ödüller ve teşekkür mektubu.",
-    "version": "2.1.0-alpha.178",
-    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.178-staging/Akademix-Setup-2.1.0-alpha.178.exe",
-    "sha256": "a413c412a59d3854adb6c58b5b87336a10faf01c548c8cc0dd01d04699f6b340",
+    "notes": "Özgü Hoca için şifre yenileme ve Rozet Merkezi ödül hedefleri.",
+    "version": "2.1.0-alpha.179",
+    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.179-staging/Akademix-Setup-2.1.0-alpha.179.exe",
+    "sha256": "ca55458c69efc72e789371d7ed9ddcb53a81c3dc7e74942538a39af356cca993",
     "targets": [
       "badges"
     ]
   },
   "releases": [
     {
-      "notes": "9 ve 10. sınıflar için rozet sıralaması, ödüller ve teşekkür mektubu.",
-      "version": "2.1.0-alpha.178",
-      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.178-staging/Akademix-Setup-2.1.0-alpha.178.exe",
-      "sha256": "a413c412a59d3854adb6c58b5b87336a10faf01c548c8cc0dd01d04699f6b340",
+      "notes": "Özgü Hoca için şifre yenileme ve Rozet Merkezi ödül hedefleri.",
+      "version": "2.1.0-alpha.179",
+      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.179-staging/Akademix-Setup-2.1.0-alpha.179.exe",
+      "sha256": "ca55458c69efc72e789371d7ed9ddcb53a81c3dc7e74942538a39af356cca993",
       "targets": [
         "badges"
       ]

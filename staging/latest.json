@@ -10,15 +10,24 @@
     ]
   },
   "published": {
-    "notes": "Rozet Merkezi ve ortak üst çubuk görünümü yenilendi.",
-    "version": "2.1.0-alpha.177",
-    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.177-staging/Akademix-Setup-2.1.0-alpha.177.exe",
-    "sha256": "b9d93371f483e8881911d6bdf6302289dc5090131e737ff9bcb35c3e867febac",
+    "notes": "9 ve 10. sınıflar için rozet sıralaması, ödüller ve teşekkür mektubu.",
+    "version": "2.1.0-alpha.178",
+    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.178-staging/Akademix-Setup-2.1.0-alpha.178.exe",
+    "sha256": "a413c412a59d3854adb6c58b5b87336a10faf01c548c8cc0dd01d04699f6b340",
     "targets": [
-      "all"
+      "badges"
     ]
   },
   "releases": [
+    {
+      "notes": "9 ve 10. sınıflar için rozet sıralaması, ödüller ve teşekkür mektubu.",
+      "version": "2.1.0-alpha.178",
+      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.178-staging/Akademix-Setup-2.1.0-alpha.178.exe",
+      "sha256": "a413c412a59d3854adb6c58b5b87336a10faf01c548c8cc0dd01d04699f6b340",
+      "targets": [
+        "badges"
+      ]
+    },
     {
       "notes": "Rozet Merkezi ve ortak üst çubuk görünümü yenilendi.",
       "version": "2.1.0-alpha.177",
@@ -44,15 +53,6 @@
       "sha256": "ddc3c7939fb4a54fe67271ba750e407df8de1eb40ea69a2df9a1fd078c378272",
       "targets": [
         "director"
-      ]
-    },
-    {
-      "notes": "Sınıf/şube satırları ve öğrenci kartları sıkılaştırıldı; her rozet tıklaması simge hareketi, renk ve +1 tepkisi verir.; Rozetler açık Kaydet ile kalıcılaşır; yeni tarihin ilk kaydı onaylanır, aynı gün tekrarında sorulmaz. Hatalı kayıtta taslak korunur.; Sınıf ve Şubeler sekmesinde verilen rozetler açılır; Genel Turnuva PDF tüm sınıf/şubeleri başarı sırasıyla birleştirir, sınıf düzeyi seçilebilir.",
-      "version": "2.1.0-alpha.149",
-      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.149-staging/Akademix-Setup-2.1.0-alpha.149.exe",
-      "sha256": "2ffb6038cebd2a1d5ddde8bfa993cf9971581c9ed4267a706e1ad26cae370ef3",
-      "targets": [
-        "badges"
       ]
     }
   ],

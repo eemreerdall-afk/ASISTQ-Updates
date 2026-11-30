@@ -10,20 +10,20 @@
     ]
   },
   "published": {
-    "notes": "Özgü Hoca için şifre yenileme ve Rozet Merkezi ödül hedefleri.",
-    "version": "2.1.0-alpha.179",
-    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.179-staging/Akademix-Setup-2.1.0-alpha.179.exe",
-    "sha256": "ca55458c69efc72e789371d7ed9ddcb53a81c3dc7e74942538a39af356cca993",
+    "notes": "Öğrenci ayrıntısında teşekkür mesajı düğmesi.",
+    "version": "2.1.0-alpha.180",
+    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.180-staging/Akademix-Setup-2.1.0-alpha.180.exe",
+    "sha256": "e381297f0bee35e02add3aee28b8074f6917cfeda4fbad29168457bd6703ebae",
     "targets": [
       "badges"
     ]
   },
   "releases": [
     {
-      "notes": "Özgü Hoca için şifre yenileme ve Rozet Merkezi ödül hedefleri.",
-      "version": "2.1.0-alpha.179",
-      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.179-staging/Akademix-Setup-2.1.0-alpha.179.exe",
-      "sha256": "ca55458c69efc72e789371d7ed9ddcb53a81c3dc7e74942538a39af356cca993",
+      "notes": "Öğrenci ayrıntısında teşekkür mesajı düğmesi.",
+      "version": "2.1.0-alpha.180",
+      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.180-staging/Akademix-Setup-2.1.0-alpha.180.exe",
+      "sha256": "e381297f0bee35e02add3aee28b8074f6917cfeda4fbad29168457bd6703ebae",
       "targets": [
         "badges"
       ]

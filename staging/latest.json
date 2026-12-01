@@ -10,20 +10,20 @@
     ]
   },
   "published": {
-    "notes": "Öğrenci ayrıntısında teşekkür mesajı düğmesi.",
-    "version": "2.1.0-alpha.180",
-    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.180-staging/Akademix-Setup-2.1.0-alpha.180.exe",
-    "sha256": "e381297f0bee35e02add3aee28b8074f6917cfeda4fbad29168457bd6703ebae",
+    "notes": "Teşekkür mektubunda okulun gönderdiği özgün görsel kullanılır.",
+    "version": "2.1.0-alpha.181",
+    "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.181-staging/Akademix-Setup-2.1.0-alpha.181.exe",
+    "sha256": "ab2a86616253554b4050bdd197a0aa75963227d32ab052c6675d51753fcfedec",
     "targets": [
       "badges"
     ]
   },
   "releases": [
     {
-      "notes": "Öğrenci ayrıntısında teşekkür mesajı düğmesi.",
-      "version": "2.1.0-alpha.180",
-      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.180-staging/Akademix-Setup-2.1.0-alpha.180.exe",
-      "sha256": "e381297f0bee35e02add3aee28b8074f6917cfeda4fbad29168457bd6703ebae",
+      "notes": "Teşekkür mektubunda okulun gönderdiği özgün görsel kullanılır.",
+      "version": "2.1.0-alpha.181",
+      "url": "https://github.com/eemreerdall-afk/ASISTQ-Updates/releases/download/v2.1.0-alpha.181-staging/Akademix-Setup-2.1.0-alpha.181.exe",
+      "sha256": "ab2a86616253554b4050bdd197a0aa75963227d32ab052c6675d51753fcfedec",
       "targets": [
         "badges"
       ]
